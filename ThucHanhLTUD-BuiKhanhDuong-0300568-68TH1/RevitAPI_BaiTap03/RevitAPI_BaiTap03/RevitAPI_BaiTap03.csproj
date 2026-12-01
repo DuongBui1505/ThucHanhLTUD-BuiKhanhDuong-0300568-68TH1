@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Tu dong phat hien phien ban Revit da cai trong thu muc mac dinh.
+         Neu may cai o o khac hoac muon chon co dinh 1 ban, sua truc tiep gia tri RevitVersion ben duoi (vi du: 2023) -->
+    <RevitVersion Condition="'$(RevitVersion)' == '' And Exists('C:\Program Files\Autodesk\Revit 2026\RevitAPI.dll')">2026</RevitVersion>
+    <RevitVersion Condition="'$(RevitVersion)' == '' And Exists('C:\Program Files\Autodesk\Revit 2025\RevitAPI.dll')">2025</RevitVersion>
+    <RevitVersion Condition="'$(RevitVersion)' == '' And Exists('C:\Program Files\Autodesk\Revit 2024\RevitAPI.dll')">2024</RevitVersion>
+    <RevitVersion Condition="'$(RevitVersion)' == '' And Exists('C:\Program Files\Autodesk\Revit 2023\RevitAPI.dll')">2023</RevitVersion>
+    <RevitVersion Condition="'$(RevitVersion)' == '' And Exists('C:\Program Files\Autodesk\Revit 2022\RevitAPI.dll')">2022</RevitVersion>
+    <RevitVersion Condition="'$(RevitVersion)' == '' And Exists('C:\Program Files\Autodesk\Revit 2021\RevitAPI.dll')">2021</RevitVersion>
+    <RevitVersion Condition="'$(RevitVersion)' == '' And Exists('C:\Program Files\Autodesk\Revit 2020\RevitAPI.dll')">2020</RevitVersion>
+    <RevitVersion Condition="'$(RevitVersion)' == '' And Exists('C:\Program Files\Autodesk\Revit 2019\RevitAPI.dll')">2019</RevitVersion>
+    <RevitVersion Condition="'$(RevitVersion)' == ''">2023</RevitVersion>
+
+    <!-- Tu dong chon .NET Framework 4.8 (Revit 2019-2024) hoac .NET 8 (Revit 2025+) -->
+    <TargetFramework Condition="'$(RevitVersion)' &gt;= '2025'">net8.0-windows</TargetFramework>
+    <TargetFramework Condition="'$(RevitVersion)' &lt; '2025'">net48</TargetFramework>
+
+    <!-- Co bien dich tu dong de tuong thich API giua cac ban Revit -->
+    <DefineConstants Condition="'$(RevitVersion)' &lt;= '2020'">$(DefineConstants);REVIT_2020_OR_OLDER</DefineConstants>
+    <DefineConstants Condition="'$(RevitVersion)' &lt;= '2021'">$(DefineConstants);REVIT_2021_OR_OLDER</DefineConstants>
+    <DefineConstants Condition="'$(RevitVersion)' &gt;= '2025'">$(DefineConstants);REVIT_2025_OR_NEWER</DefineConstants>
+
+    <Platforms>AnyCPU;x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>latest</LangVersion>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>None</ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="RevitAPI">
+      <HintPath>C:\Program Files\Autodesk\Revit $(RevitVersion)\RevitAPI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="RevitAPIUI">
+      <HintPath>C:\Program Files\Autodesk\Revit $(RevitVersion)\RevitAPIUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>
