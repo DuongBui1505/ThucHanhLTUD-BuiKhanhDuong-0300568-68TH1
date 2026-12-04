@@ -1,0 +1,14 @@
+HUONG DAN CHAY PROJECT REVIT API 04 (Presentation 11)
+=====================================================
+
+1. Giai nen thu muc nay ra may.
+2. Mo file RevitAPI_BaiTap04.sln bang Visual Studio 2022.
+3. Nhan Ctrl + Shift + B (hoac Build -> Build Solution).
+   -> File DLL tao ra tai: RevitAPI_BaiTap04\bin\Debug\RevitAPI_BaiTap04.dll
+4. Mo Revit -> tab Add-Ins -> External Tools -> Add-In Manager (Manual Mode) -> Load file DLL tren.
+5. Chay 5 lenh tuong ung voi 5 bai trong Presentation 11:
+   * E001_GetCoordinate.Class1          : Bai 1 - Quet chon doi tuong truoc -> lay toa do LocationPoint / LocationCurve
+   * CreateSlabByPoint.Class1           : Bai 2 - Chay lenh -> click 4 diem tao san (Floor/Slab)
+   * E003_Delete_Element.Class1         : Bai 3 - Chon doi tuong truoc -> xoa va dem tong so doi tuong da xoa
+   * E004_MoveElement.Class1            : Bai 4 - Chon cot/tuong/dam truoc -> dich chuyen theo vector (10, 10, 0)
+   * E005_WallLocationParameters.Class1 : Bai 5 (Slide 26) - Tao 7 truong Text (ElementID, Position_X1..Z2) va dien toa do cho tuong

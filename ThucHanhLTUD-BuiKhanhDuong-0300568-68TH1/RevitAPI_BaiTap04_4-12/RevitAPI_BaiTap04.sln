@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RevitAPI_BaiTap04", "RevitAPI_BaiTap04\RevitAPI_BaiTap04.csproj", "{64F313E5-08F9-53C5-9661-40AB6F72E407}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{64F313E5-08F9-53C5-9661-40AB6F72E407}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64F313E5-08F9-53C5-9661-40AB6F72E407}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64F313E5-08F9-53C5-9661-40AB6F72E407}.Debug|x64.ActiveCfg = Debug|x64
+		{64F313E5-08F9-53C5-9661-40AB6F72E407}.Debug|x64.Build.0 = Debug|x64
+		{64F313E5-08F9-53C5-9661-40AB6F72E407}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64F313E5-08F9-53C5-9661-40AB6F72E407}.Release|Any CPU.Build.0 = Release|Any CPU
+		{64F313E5-08F9-53C5-9661-40AB6F72E407}.Release|x64.ActiveCfg = Release|x64
+		{64F313E5-08F9-53C5-9661-40AB6F72E407}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {295C8551-E71A-5615-B82D-350FB6612AC3}
+	EndGlobalSection
+EndGlobal
