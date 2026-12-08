@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Text>01 - Wall Geometry: Count Faces &amp; Edges (F002)</Text>
+    <FullClassName>RevitAPI_05_Geometry.F002_WallGeometry</FullClassName>
+    <Assembly>CHANGE_TO_FULL_PATH\RevitAPI_05_Geometry.dll</Assembly>
+    <ClientId>ce2464c7-58dc-4d79-a561-b5852b404c66</ClientId>
+    <VendorId>HUCE</VendorId>
+    <VendorDescription>Revit API 05 - GeometryObject &amp; Adjacent Elements</VendorDescription>
+  </AddIn>
+  <AddIn Type="Command">
+    <Text>02 - Find Adjacent Elements - All (F003)</Text>
+    <FullClassName>RevitAPI_05_Geometry.F003_FindAdjacentElement</FullClassName>
+    <Assembly>CHANGE_TO_FULL_PATH\RevitAPI_05_Geometry.dll</Assembly>
+    <ClientId>c36328c4-7ff0-4410-86c4-2807b9ec88a5</ClientId>
+    <VendorId>HUCE</VendorId>
+    <VendorDescription>Revit API 05 - GeometryObject &amp; Adjacent Elements</VendorDescription>
+  </AddIn>
+  <AddIn Type="Command">
+    <Text>03 - Find Adjacent Elements - Beams/Columns/Floors (F003 Filtered)</Text>
+    <FullClassName>RevitAPI_05_Geometry.F003_FindAdjacentElement_Filtered</FullClassName>
+    <Assembly>CHANGE_TO_FULL_PATH\RevitAPI_05_Geometry.dll</Assembly>
+    <ClientId>9f6b024e-ecb8-4700-b3a6-041ddd640dd8</ClientId>
+    <VendorId>HUCE</VendorId>
+    <VendorDescription>Revit API 05 - GeometryObject &amp; Adjacent Elements</VendorDescription>
+  </AddIn>
+</RevitAddIns>
