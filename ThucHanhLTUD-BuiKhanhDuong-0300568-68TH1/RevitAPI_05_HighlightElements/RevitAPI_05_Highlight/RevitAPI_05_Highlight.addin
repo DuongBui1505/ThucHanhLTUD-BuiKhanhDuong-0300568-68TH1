@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Text>01 - Highlight Walls (Slide 4)</Text>
+    <FullClassName>RevitAPI_05_Highlight.F001_HighlightWalls</FullClassName>
+    <Assembly>CHANGE_TO_FULL_PATH\RevitAPI_05_Highlight.dll</Assembly>
+    <ClientId>ff16dbc3-a079-4b0a-918c-51535611bfc7</ClientId>
+    <VendorId>HUCE</VendorId>
+    <VendorDescription>Revit API 05 - Highlight Elements</VendorDescription>
+  </AddIn>
+  <AddIn Type="Command">
+    <Text>02 - Highlight Columns &amp; Beams (Slide 5 - Auto/Selection)</Text>
+    <FullClassName>RevitAPI_05_Highlight.F001_HighlightColumnsAndBeams</FullClassName>
+    <Assembly>CHANGE_TO_FULL_PATH\RevitAPI_05_Highlight.dll</Assembly>
+    <ClientId>443a4334-e5ef-4330-801f-931462106c70</ClientId>
+    <VendorId>HUCE</VendorId>
+    <VendorDescription>Revit API 05 - Highlight Elements</VendorDescription>
+  </AddIn>
+  <AddIn Type="Command">
+    <Text>03 - Pick &amp; Highlight Columns &amp; Beams (Slide 5 - Interactive)</Text>
+    <FullClassName>RevitAPI_05_Highlight.F001_PickAndHighlightColumnsBeams</FullClassName>
+    <Assembly>CHANGE_TO_FULL_PATH\RevitAPI_05_Highlight.dll</Assembly>
+    <ClientId>0f025447-7fc8-451c-8ff3-001dfd5f9746</ClientId>
+    <VendorId>HUCE</VendorId>
+    <VendorDescription>Revit API 05 - Highlight Elements</VendorDescription>
+  </AddIn>
+</RevitAddIns>
