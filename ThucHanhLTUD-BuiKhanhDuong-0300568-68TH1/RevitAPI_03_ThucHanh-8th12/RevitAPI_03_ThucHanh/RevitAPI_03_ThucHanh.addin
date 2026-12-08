@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Text>01 - Get Wall Parameters (C001)</Text>
+    <FullClassName>RevitAPI_03_ThucHanh.C001_GetParameters</FullClassName>
+    <Assembly>CHANGE_TO_FULL_PATH\RevitAPI_03_ThucHanh.dll</Assembly>
+    <ClientId>7fa756bd-c5d1-4e5a-9fa4-a672df60ee73</ClientId>
+    <VendorId>HUCE</VendorId>
+    <VendorDescription>Revit API 03 - Parameters &amp; Data Export</VendorDescription>
+  </AddIn>
+  <AddIn Type="Command">
+    <Text>02 - Beam &amp; Column Type Params (C0011)</Text>
+    <FullClassName>RevitAPI_03_ThucHanh.C0011_Parameter_Beam_Column</FullClassName>
+    <Assembly>CHANGE_TO_FULL_PATH\RevitAPI_03_ThucHanh.dll</Assembly>
+    <ClientId>0377874f-6517-4400-bd24-5c6cfc2a398c</ClientId>
+    <VendorId>HUCE</VendorId>
+    <VendorDescription>Revit API 03 - Parameters &amp; Data Export</VendorDescription>
+  </AddIn>
+  <AddIn Type="Command">
+    <Text>03 - Add Shared Parameter Note (C002)</Text>
+    <FullClassName>RevitAPI_03_ThucHanh.C002_AddParameters</FullClassName>
+    <Assembly>CHANGE_TO_FULL_PATH\RevitAPI_03_ThucHanh.dll</Assembly>
+    <ClientId>f27de0cb-3024-414d-91ed-3e8e4169bbe4</ClientId>
+    <VendorId>HUCE</VendorId>
+    <VendorDescription>Revit API 03 - Parameters &amp; Data Export</VendorDescription>
+  </AddIn>
+  <AddIn Type="Command">
+    <Text>04 - Set Value For Note (C003)</Text>
+    <FullClassName>RevitAPI_03_ThucHanh.C003_SetParameters</FullClassName>
+    <Assembly>CHANGE_TO_FULL_PATH\RevitAPI_03_ThucHanh.dll</Assembly>
+    <ClientId>a3c2a12e-184f-4f78-8bfc-c833483e22a2</ClientId>
+    <VendorId>HUCE</VendorId>
+    <VendorDescription>Revit API 03 - Parameters &amp; Data Export</VendorDescription>
+  </AddIn>
+  <AddIn Type="Command">
+    <Text>05 - Export Wall Data To Text (D001)</Text>
+    <FullClassName>RevitAPI_03_ThucHanh.D001_SaveText</FullClassName>
+    <Assembly>CHANGE_TO_FULL_PATH\RevitAPI_03_ThucHanh.dll</Assembly>
+    <ClientId>2dceee7c-040c-491a-a159-4e0d9aa8759c</ClientId>
+    <VendorId>HUCE</VendorId>
+    <VendorDescription>Revit API 03 - Parameters &amp; Data Export</VendorDescription>
+  </AddIn>
+  <AddIn Type="Command">
+    <Text>06 - Bai Tap: Wall ElementID &amp; Position X1..Z2</Text>
+    <FullClassName>RevitAPI_03_ThucHanh.BaiTap_WallPositionParams</FullClassName>
+    <Assembly>CHANGE_TO_FULL_PATH\RevitAPI_03_ThucHanh.dll</Assembly>
+    <ClientId>13ff6171-44eb-442b-bbe3-fb90a2917ed8</ClientId>
+    <VendorId>HUCE</VendorId>
+    <VendorDescription>Revit API 03 - Parameters &amp; Data Export</VendorDescription>
+  </AddIn>
+</RevitAddIns>

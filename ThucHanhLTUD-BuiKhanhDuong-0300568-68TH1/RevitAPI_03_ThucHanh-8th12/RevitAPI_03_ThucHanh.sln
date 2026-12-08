@@ -1,0 +1,45 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RevitAPI_03_ThucHanh", "RevitAPI_03_ThucHanh\RevitAPI_03_ThucHanh.csproj", "{C693304F-8CA8-41FF-B360-6AAC06C309BB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		AutoDetect|Any CPU = AutoDetect|Any CPU
+		Revit2026|Any CPU = Revit2026|Any CPU
+		Revit2025|Any CPU = Revit2025|Any CPU
+		Revit2024|Any CPU = Revit2024|Any CPU
+		Revit2023|Any CPU = Revit2023|Any CPU
+		Revit2022|Any CPU = Revit2022|Any CPU
+		Revit2021|Any CPU = Revit2021|Any CPU
+		Revit2020|Any CPU = Revit2020|Any CPU
+		Revit2019|Any CPU = Revit2019|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.AutoDetect|Any CPU.ActiveCfg = AutoDetect|Any CPU
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.AutoDetect|Any CPU.Build.0 = AutoDetect|Any CPU
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.Revit2026|Any CPU.ActiveCfg = Revit2026|Any CPU
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.Revit2026|Any CPU.Build.0 = Revit2026|Any CPU
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.Revit2025|Any CPU.ActiveCfg = Revit2025|Any CPU
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.Revit2025|Any CPU.Build.0 = Revit2025|Any CPU
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.Revit2024|Any CPU.ActiveCfg = Revit2024|Any CPU
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.Revit2024|Any CPU.Build.0 = Revit2024|Any CPU
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.Revit2023|Any CPU.ActiveCfg = Revit2023|Any CPU
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.Revit2023|Any CPU.Build.0 = Revit2023|Any CPU
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.Revit2022|Any CPU.ActiveCfg = Revit2022|Any CPU
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.Revit2022|Any CPU.Build.0 = Revit2022|Any CPU
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.Revit2021|Any CPU.ActiveCfg = Revit2021|Any CPU
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.Revit2021|Any CPU.Build.0 = Revit2021|Any CPU
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.Revit2020|Any CPU.ActiveCfg = Revit2020|Any CPU
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.Revit2020|Any CPU.Build.0 = Revit2020|Any CPU
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.Revit2019|Any CPU.ActiveCfg = Revit2019|Any CPU
+		{C693304F-8CA8-41FF-B360-6AAC06C309BB}.Revit2019|Any CPU.Build.0 = Revit2019|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ED2DFB0E-161B-4EEA-953E-532DB1EC8CC3}
+	EndGlobalSection
+EndGlobal
